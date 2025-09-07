@@ -46,7 +46,7 @@ Passos
     Clone o repositório:
     Bash
 
-git clone https://github.com/seuUsername/desafio-seuUsername-2025.git
+git clone https://github.com/AndersonJr-Dev/desafio-AndersonJr-Dev-2025.git
 
 Acesse a pasta do projeto:
 Bash
